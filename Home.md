@@ -2,6 +2,10 @@ Welcome to the Alternis Kerbol Rekerjiggered wiki.
 
 ![http://i.imgur.com/uVAiSPj.png](http://i.imgur.com/uVAiSPj.png)
 
+Misc Pages:
+
+Calendar
+
 Body list:
 
 [The Sun](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/The-Sun)
@@ -24,7 +28,7 @@ Bop
 
 Pol
 
-Tylo
+[Tylo](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/Tylo)
 
 Dres
 
