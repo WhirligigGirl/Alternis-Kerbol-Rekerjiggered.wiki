@@ -19,3 +19,5 @@ Tylo has two moons:
 * Duna
 
 ![https://i.imgur.com/vgP9t0I.png](https://i.imgur.com/vgP9t0I.png)
+
+*Tylo, with the Cloud Pack installed.*
