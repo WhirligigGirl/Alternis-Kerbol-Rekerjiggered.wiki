@@ -4,7 +4,7 @@ Welcome to the Alternis Kerbol Rekerjiggered wiki.
 
 Body list:
 
-The Sun
+[The Sun](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/The-Sun)
 
 Moho
 
