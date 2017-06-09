@@ -2,6 +2,20 @@
 
 Jool is a large gas giant planet orbiting in The Sun's habitable zone. It has white and pale blue clouds, and a blue atmosphere.
 
+* Radius = 6,000,000 meters
+* Surface Gravity = 0.8 G
+* Orbital Inclination = 1.957
+* Orbital Eccentricity = 0.017
+* Semi-Major Axis = 13605008470
+* Longitude of AscendingNode = 35
+* Argument of Periapsis = 0
+* Mean Anomaly at Epoch = 0.1
+* Atmospheric Pressure = 15 atm
+* Atmosphere Height = 200,000
+* Atmosphere Temperature = 800 K, cooler as you go up.
+* Oxygen = None
+* Composition = Hydrogen and Helium
+
 Jool has five moons.
 
 * Minmus
