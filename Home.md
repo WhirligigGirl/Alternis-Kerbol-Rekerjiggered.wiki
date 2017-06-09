@@ -1,5 +1,7 @@
 Welcome to the Alternis Kerbol Rekerjiggered wiki.
 
+![http://i.imgur.com/uVAiSPj.png](http://i.imgur.com/uVAiSPj.png)
+
 Body list:
 
 The Sun
