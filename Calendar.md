@@ -8,7 +8,7 @@ Ticks: 1/60 of a Minute, 0.98 real seconds.
 
 The replacement for the year is the **Joy**, or JOolean Year. It is equal to about 15.23 weeks, exactly 9,211,018.76215 seconds, and is about equal to a stock Kerbin year.
 
-The replacement for the day is the **Rote*, or Rotational pEriod. It is equal to the *Sidereal* period of Kerbin. (I was too lazy to calculate the solar period, oops.) It is about 59 hours long, or exactly 211,926.35802 seconds long. There are 43.46 Rotes in a Joy.
+The replacement for the day is the **Rote**, or Rotational pEriod. It is equal to the *Sidereal* period of Kerbin. (I was too lazy to calculate the solar period, oops.) It is about 59 hours long, or exactly 211,926.35802 seconds long. There are 43.46 Rotes in a Joy.
 
 The replacement for the hour is the **Sour**, or Sixtieth hOUR. It is equal to 1/60th of a Rote. It is about 98% of an hour, or exactly 3532.105967 seconds long.
 
