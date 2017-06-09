@@ -10,7 +10,7 @@ Moho
 
 Eve
 
-Jool
+[Jool](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/Jool)
 
 Minmus
 
