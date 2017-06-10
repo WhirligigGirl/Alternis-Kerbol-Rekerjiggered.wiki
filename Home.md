@@ -4,7 +4,7 @@ Welcome to the Alternis Kerbol Rekerjiggered wiki.
 
 Misc Pages:
 
-Calendar
+[Calendar](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/Calendar)
 
 Body list:
 
