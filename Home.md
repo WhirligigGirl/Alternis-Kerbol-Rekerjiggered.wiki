@@ -2,11 +2,11 @@ Welcome to the Alternis Kerbol Rekerjiggered wiki.
 
 ![http://i.imgur.com/uVAiSPj.png](http://i.imgur.com/uVAiSPj.png)
 
-Misc Pages:
+**Misc Pages:**
 
 [Calendar](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/Calendar)
 
-Body list:
+**Body list:**
 
 [The Sun](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/The-Sun)
 
