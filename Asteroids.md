@@ -20,3 +20,6 @@ Jool has swept the inner solar system clear of most debris, by ejecting them int
 
 The Alternis System's main asteroid belt is a region of leftovers from Jool's formation in between Tylo and Eeloo. They can have eccentric, inclined, and distant orbits. They are the most diverse orbit group of asteroids in the system.
 
+**Orbiting alongside *every planet***
+
+Just as with the stock system, if you use the B612 pack's telescope you can spawn asteroids around the orbit of any planet directly above the one you're orbiting. Annoyingly regardless of whether or not it makes sense to have asteroids there...
