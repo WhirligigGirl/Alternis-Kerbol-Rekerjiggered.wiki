@@ -1,10 +1,14 @@
-Welcome to the Alternis Kerbol Rekerjiggered wiki.
+Welcome to the Alternis Kerbol Rekerjiggered wiki. The Current version of Alternis Kerbol according to this wiki is Rekerjiggered 2.0.3.
 
 ![http://i.imgur.com/uVAiSPj.png](http://i.imgur.com/uVAiSPj.png)
 
 **Misc Pages:**
 
 [Calendar](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/Calendar)
+
+Asteroids
+
+Alternis Kerbol: About and History
 
 **Body list:**
 
