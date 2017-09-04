@@ -6,7 +6,7 @@ Welcome to the Alternis Kerbol Rekerjiggered wiki. The Current version of Altern
 
 [Calendar](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/Calendar)
 
-Asteroids
+[Asteroids](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/Asteroids)
 
 Alternis Kerbol: About and History
 
