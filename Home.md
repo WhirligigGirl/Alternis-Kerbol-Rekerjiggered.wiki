@@ -30,7 +30,7 @@ Kerbin
 
 Bop
 
-Pol
+[Pol](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/Pol)
 
 [Tylo](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/Tylo)
 
