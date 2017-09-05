@@ -1,3 +1,45 @@
+***ABOUT***
+
+Alternis Kerbol replaces the solar system in stock Kerbal Space Program with something new and different. In order of noticeability, it changes the sun lighting to a harsh yellow, it places Kerbin in orbit around a gas giant alongside other moons, and it rearranges and tweaks the entire solar system into something new.
+
+![http://i.imgur.com/rWWqQyH.png](http://i.imgur.com/rWWqQyH.png)
+
+In order of distance and heiarchy, we have:
+
+The Sun: A G5 type main sequence star. Cooler than the stock Sun though it may be, Kerbals in this system seem to have somewhat more light sensitive eyes.
+
+Moho: A brown rock with a thin, angry, superheated atmosphere. Take caution while landing, you don't want your rocket parts to be rendered nonfunctional at the last minute...
+
+Eve: A ringed yellow planet with some sort of tarry oceans.
+
+Jool: A gaseous planet, with a blue atmosphere and white fluffy water vapor clouds.
+
+Minmus: The first moon of Jool, a small ball of reddish ices and rocks.
+
+Laythe: A lush forest planet orbiting Jool.
+
+Mun: A mid-sized chunky rocky satellite of Jool.
+
+Kerbin: Very much like Laythe, a more modest and evolved living satellite of Jool and home to Kerbals.
+
+Bop: A hopelessly dense chunk of sand and lead orbiting, of all things, Kerbin.
+
+Pol: A tenuously held together collection of reddish and yellow rocks flying in roughly the same orbit.
+
+Tylo: A planet orbiting the sun. A huge planet. A huge rocky planet with a thin atmosphere.
+
+Dres: Craters on a ball orbiting Tylo.
+
+Duna: Dunes on a ball orbiting Tylo.
+
+Eeloo: A big icy ball orbiting the sun.
+
+Vall: I legit don't know what's going on here. Ice, probably. Maybe some chocolate? Idk.
+
+Oh and some comets too.
+
+***HISTORY***
+
 Alternis Kerbol was first in [development](https://forum.kerbalspaceprogram.com/index.php?/topic/56010-alternis-kerbol-development-thread/) in December, 2013. The version of KSP at the time was 0.22, the first version to have career mode.
 
 ![http://i.imgur.com/K81zpN1.png](http://i.imgur.com/K81zpN1.png)
