@@ -26,7 +26,7 @@ Tylo has two moons:
 
 ![http://i.imgur.com/V9ChvBT.png](http://i.imgur.com/V9ChvBT.png)
 
-ack when Alternis Kerbol 0.1 was out, Tylo was an extremely difficult destination. Harder than Eve to land and return from. I'd only ever seen one person do the mission, and that was without the Deadly Reentry mod that added re-entry heating. Now re-entry heating is on by default. Tylo is right now the single most difficult planet to land on, in this mod or in stock.
+Back when Alternis Kerbol 0.1 was out, Tylo was an extremely difficult destination. Harder than Eve to land and return from. I'd only ever seen one person do the mission, and that was without the Deadly Reentry mod that added re-entry heating. Now re-entry heating is on by default. Tylo is right now the single most difficult planet to land on, in this mod or in stock.
 
 Easy Mode: Land a space probe on the surface of Super Tylo. You get one gold star.
 Normal Mode: Land a kerballed spacecraft on the surface of Super Tylo, plant a flag, and get back into orbit. You will be rewarded with two gold stars. (Three if you're the first person to do it)
