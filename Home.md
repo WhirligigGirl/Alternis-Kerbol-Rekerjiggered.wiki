@@ -26,7 +26,7 @@ Laythe
 
 Mun
 
-Kerbin
+[Kerbin](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/Kerbin)
 
 Bop
 
