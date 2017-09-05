@@ -6,7 +6,7 @@ Since around version 0.18, people had been working on planet modding, to little 
 
 ![https://i.imgur.com/9Jzaaim.png](https://i.imgur.com/9Jzaaim.png)
 
-The main feature of the mod was (and still is) to put the home planet in orbit around Jool, alongside other moons. This has been replicated several times since, some in homage to Alternis Kerbol, such as in the case of New Horizons. The mod went through several development releases before migrating to the [release thread](https://forum.kerbalspaceprogram.com/index.php?/topic/57742-023-alternis-kerbol-release-thread-v01-jan-3-development-halted/), where it attained a version number of 0.1.
+The main feature of the mod was (and still is) to put the home planet in orbit around Jool, alongside other moons. A main feature being the color map made by Winston. This has been replicated several times since, some in homage to Alternis Kerbol, such as in the case of New Horizons. The mod went through several development releases before migrating to the [release thread](https://forum.kerbalspaceprogram.com/index.php?/topic/57742-023-alternis-kerbol-release-thread-v01-jan-3-development-halted/), where it attained a version number of 0.1.
 
 ![http://i.imgur.com/8sqha97.png](http://i.imgur.com/8sqha97.png)
 
@@ -30,3 +30,7 @@ At 0.1, the change log from the stock system was:
     * Lighting: Ambient light now nonexistent in space, dimmer on planet surfaces. Sun is slightly reddish-yellow. Atmosphere colors tweaked to simulate the effect of a slightly redder sun.
 General: Most orbits have at least some inclination and eccentricity now, as opposed to being perfect circles like the Kerbin system
     * Timewarp: All body timewarp limits now follow one universal rule: everything up to 10,000x is allowed below 200 km, 100,000x allowed above
+
+By early 2014, NovaSilisko had stopped developing Alternis Kerbol and began his hiatus from Kerbal Space Program modding.
+
+Alternis Kerbol lay dormant as planet modding progressed. Planet Factory and Planet Factory Creator's Edition waxed and waned, The Real Solar System grew to remarkable power and accuracy. It would have been possible throughout much of 2014 or 2015 to recreate Alternis Kerbol during that time with Real Solar System's plugin. No one made that attempt. Kopernicus was finally gaining ground, and the Outer Planets Mod, New Horizons, and other complicated system overhauls 
