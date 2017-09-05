@@ -14,3 +14,5 @@ Alternis Kerbin closely resembles the Stock Kerbin in geology and terrain. It ha
 Kerbin has one subsatellite, Bop.
 
 ![http://i.imgur.com/0NuaEFT.png](http://i.imgur.com/0NuaEFT.png)
+
+The Kerbal Space Center can be found adjacent to a large volcano, meant to replace the western "K2" mountain range of stock Kerbin. Most of the Alternis Kerbin map is made up of a mismatched montage of the stock planet's terrain.
