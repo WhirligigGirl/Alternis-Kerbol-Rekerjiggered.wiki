@@ -11,7 +11,7 @@ Alternis Kerbin closely resembles the Stock Kerbin in geology and terrain. It ha
 * Orbital Eccentricity = 0.0121
 * Semi-Major Axis = 68500000 meters
 
-Kerbin has one subsatellite, Bop.
+Kerbin has one subsatellite, [Bop](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/Bop).
 
 ![http://i.imgur.com/0NuaEFT.png](http://i.imgur.com/0NuaEFT.png)
 
