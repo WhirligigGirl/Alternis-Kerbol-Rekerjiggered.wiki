@@ -22,7 +22,7 @@ Eve
 
 Minmus
 
-Laythe
+[Laythe](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/Laythe)
 
 Mun
 
