@@ -28,7 +28,7 @@ Mun
 
 [Kerbin](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/Kerbin)
 
-Bop
+[Bop](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/Bop)
 
 [Pol](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/Pol)
 
