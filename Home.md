@@ -8,7 +8,7 @@ Welcome to the Alternis Kerbol Rekerjiggered wiki. The Current version of Altern
 
 [Asteroids](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/Asteroids)
 
-About and History
+[About and History](https://github.com/GregroxMun/Alternis-Kerbol-Rekerjiggered/wiki/About-and-History)
 
 **Body list:**
 
