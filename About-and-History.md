@@ -125,7 +125,7 @@ The current changelog from the stock system is as follows:
     * Sun: Shrunk to 7500km, gravity increased to keep planetary speeds the same. 
     * General: Most orbits have at least some inclination and eccentricity now, as opposed to being perfect circles like the Kerbin system. All atmospheres are defined realistically using OhioBob's calculator.
     * Science: Science configs have been made for all modified bodies, and many bodies have modified science multipliers.
-Mods: Compatibility for PlanetShine, Kopernicus Expansion Rekerjiggered, Distant Object Enhancement, Outer Planets Mod, Kronometer, and Principia.
+    *Mods: Compatibility for PlanetShine, Kopernicus Expansion Rekerjiggered, Distant Object Enhancement, Outer Planets Mod, Kronometer, and Principia.
     * Visual Mods: E.V.E. configs available through GitHub, alongside WIP Scatterer. (Though I recommend you don't use scatterer with this mod, not yet anyway.)
 
 It's September 4th, 2017. It's been over two years since I started this whole planet modding business. Alternis Kerbol Rekerjiggered will always hold a special place in my heart and mind. Despite, you know, it's not *really* fully my mod...
