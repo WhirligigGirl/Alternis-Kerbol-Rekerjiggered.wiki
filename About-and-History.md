@@ -70,7 +70,7 @@ At 0.1, the change log from the stock system was:
     * Dres: First moon of Tylo
     * Sun: Mesh scaled up to actually match its radius, shrunken to be less crazy huge
     * Lighting: Ambient light now nonexistent in space, dimmer on planet surfaces. Sun is slightly reddish-yellow. Atmosphere colors tweaked to simulate the effect of a slightly redder sun.
-General: Most orbits have at least some inclination and eccentricity now, as opposed to being perfect circles like the Kerbin system
+    * General: Most orbits have at least some inclination and eccentricity now, as opposed to being perfect circles like the Kerbin system
     * Timewarp: All body timewarp limits now follow one universal rule: everything up to 10,000x is allowed below 200 km, 100,000x allowed above
 
 By early 2014, NovaSilisko had stopped developing Alternis Kerbol and began his hiatus from Kerbal Space Program modding.
