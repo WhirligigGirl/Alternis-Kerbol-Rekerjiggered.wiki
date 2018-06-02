@@ -14,7 +14,7 @@ Jool has a sort of an incredibly diffuse ring system, a set of boulders (or "moo
 
 **Trojans and Greeks**
 
-Jool has swept the inner solar system clear of most debris, by ejecting them into the outer solar system, capturing them into orbit for a while, or in some cases, capturing them into Jool's fourth and fifth lagrangian points. These asteroids can be found 60 degrees ahead of and behind Jool's orbit, and they all have exactly the same orbital period as Jool. Voyaging out to find one, therefore, can not be done by waiting for a flyby nor can it be done by a standard hohmann transfer.
+Jool has swept the inner solar system clear of most debris, by ejecting them into the outer solar system, capturing them into orbit for a while, or in some cases, capturing them into Jool's fourth and fifth lagrangian points. These asteroids can be found 60 degrees ahead of and behind Jool's orbit, and they all have exactly the same orbital period as Jool. Voyaging out to find one, therefore, can not be done by waiting for one to flyby Jool nor can it be done by a standard hohmann transfer.
 
 **The Main Belt**
 
